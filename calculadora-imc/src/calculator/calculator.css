@@ -12,6 +12,7 @@
 }
  
 body{
+    width: 100vw;
     height: 100vh;
     display: flex;
     justify-content: center;
@@ -72,18 +73,36 @@ h1{
     box-shadow: 7px 7px 7px var(--black);
     padding-block: 2%;
 }
- 
+
 .value{
     width: 60%;
-    height: 40px;
+    height: 60px;
     font-size: 15px;
     text-align: center;
-    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     border:  1px solid var(--black);
     color: var(--black);
     background-color: var(--white);
 }
- 
+
 span{
     color: var(--white);
+}
+
+@media (width < 500px){
+    body {
+        padding-left: 10%;
+    }
+
+    .container {
+        width: 90%;
+        flex-flow: column wrap;
+        gap: 30px;
+    }
+
+    .calculator, .result {
+        width: 100%;
+    }
 }
